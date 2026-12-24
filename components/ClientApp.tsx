@@ -1,63 +1,80 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import React, { useEffect, useState } from "react"
+import gsap from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
 import Lenis from "lenis"
-import Navbar from "@/components/Navbar"
-import Hero from "@/components/Hero"
-import Skills from "@/components/Skills"
-import Projects from "@/components/Projects"
-import About from "@/components/About"
-import Experience from "@/components/Experience"
-import Contact from "@/components/Contact"
-import Footer from "@/components/Footer"
+import HeroSection from "./HeroSection"
+import TechStackMarquee from "./TechStackMarquee"
+import MarqueeSection from "./MarqueeSection"
+import AboutSection from "./AboutSection"
+import ServicesSection from "./ServicesSection"
+import ProjectsSection from "./ProjectsSection"
+import ExperienceSection from "./ExperienceSection"
+import EducationSection from "./EducationSection"
+import ExperienceFooter from "./ExperienceFooter"
+import ContactModal from "./ContactModal"
 import { notifyLenisChange } from "@/lib/use-lenis"
 
+gsap.registerPlugin(ScrollTrigger)
+
 export default function ClientApp() {
-  const lenisRef = useRef<Lenis | null>(null)
+  const [contactOpen, setContactOpen] = useState(false)
 
   useEffect(() => {
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
-
     const lenis = new Lenis({
-      duration: 1.15,
-      easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smoothWheel: !reduceMotion,
-      wheelMultiplier: 0.95,
-      touchMultiplier: 1.6,
-      infinite: false,
+      duration: 1.25,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      touchMultiplier: 1.5,
     })
-    lenisRef.current = lenis
+
     window.__lenis = lenis
     notifyLenisChange()
 
-    let rafId = 0
-    const raf = (time: number) => {
-      lenis.raf(time)
-      rafId = requestAnimationFrame(raf)
+    lenis.on("scroll", ScrollTrigger.update)
+
+    const update = (time: number) => {
+      lenis.raf(time * 1000)
     }
-    rafId = requestAnimationFrame(raf)
+
+    gsap.ticker.add(update)
+    gsap.ticker.lagSmoothing(0)
+
+    const handleAnchorClick = (e: MouseEvent) => {
+      const target = (e.target as HTMLElement)?.closest('a[href^="#"]') as HTMLAnchorElement | null
+      if (!target) return
+      const href = target.getAttribute("href")
+      if (!href || href === "#") return
+      const el = document.querySelector(href)
+      if (!el) return
+      e.preventDefault()
+      lenis.scrollTo(el as HTMLElement, { offset: 0, duration: 1.2 })
+    }
+
+    document.addEventListener("click", handleAnchorClick)
 
     return () => {
-      cancelAnimationFrame(rafId)
+      document.removeEventListener("click", handleAnchorClick)
+      gsap.ticker.remove(update)
       lenis.destroy()
-      lenisRef.current = null
       window.__lenis = null
       notifyLenisChange()
     }
   }, [])
 
   return (
-    <>
-      <Navbar />
-      <main className="relative z-10 min-h-screen bg-ink">
-        <Hero />
-        <Skills />
-        <Projects />
-        <About />
-        <Experience />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <main className="bg-[#0C0C0C] min-h-screen w-full" style={{ overflowX: "clip" }}>
+      <HeroSection onOpenContact={() => setContactOpen(true)} />
+      <TechStackMarquee />
+      <MarqueeSection />
+      <AboutSection onOpenContact={() => setContactOpen(true)} />
+      <ServicesSection />
+      <ProjectsSection />
+      <ExperienceSection />
+      <EducationSection />
+      <ExperienceFooter onOpenContact={() => setContactOpen(true)} />
+      <ContactModal isOpen={contactOpen} onClose={() => setContactOpen(false)} />
+    </main>
   )
 }
