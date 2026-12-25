@@ -33,6 +33,19 @@ const archivo = localFont({
   fallback: ["Arial Black", "sans-serif"],
 })
 
+const dmSans = localFont({
+  src: [
+    {
+      path: "./fonts/DMSans-Variable.woff2",
+      weight: "400 700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-dm-sans",
+  display: "swap",
+  fallback: ["-apple-system", "BlinkMacSystemFont", "system-ui", "sans-serif"],
+})
+
 const title = "Arumuga Raja — Full-Stack Developer"
 const description =
   "Portfolio of Arumuga Raja P — Full-Stack Developer crafting striking, modern web applications with Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, and Supabase."
@@ -68,15 +81,11 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${instrumentSerif.variable} ${archivo.variable}`}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html
+      lang="en"
+      className={`${instrumentSerif.variable} ${archivo.variable} ${dmSans.variable}`}
+    >
+      <head />
       <body>{children}</body>
     </html>
   )

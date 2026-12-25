@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Code2, Eye, Sparkles } from "lucide-react";
 import FadeIn from "./FadeIn";
+import { GlassBoltAsset, GlassMechanismAsset } from "./GlassyAssets";
 
 type ServiceCard = {
   id: number;
@@ -657,7 +658,17 @@ export default function ServicesSection() {
         }}
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+      {/* Floating Glassy 3D Assets (unique to Services) */}
+      <GlassMechanismAsset
+        className="hidden md:block absolute top-14 right-[3%] lg:right-[5%] w-[125px] lg:w-[165px] z-0 opacity-90"
+        floatDelay={0.2}
+      />
+      <GlassBoltAsset
+        className="hidden md:block absolute bottom-12 left-[3%] lg:left-[5%] w-[120px] lg:w-[155px] z-0 opacity-90"
+        floatDelay={0.9}
+      />
+
+      <div className="relative z-10 w-full px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20">
         <FadeIn
           y={40}
           className="mb-10 sm:mb-14 flex flex-col md:flex-row md:items-end md:justify-between gap-4 border-b border-white/10 pb-6"

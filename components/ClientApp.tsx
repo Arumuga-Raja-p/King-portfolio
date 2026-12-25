@@ -14,6 +14,8 @@ import ExperienceSection from "./ExperienceSection"
 import EducationSection from "./EducationSection"
 import ExperienceFooter from "./ExperienceFooter"
 import ContactModal from "./ContactModal"
+import GyroscopeCursor from "./GyroscopeCursor"
+import SideNavbar from "./SideNavbar"
 import { notifyLenisChange } from "@/lib/use-lenis"
 
 gsap.registerPlugin(ScrollTrigger)
@@ -65,12 +67,14 @@ export default function ClientApp() {
 
   return (
     <main className="bg-[#0C0C0C] min-h-screen w-full" style={{ overflowX: "clip" }}>
+      <GyroscopeCursor />
+      <SideNavbar onOpenContact={() => setContactOpen(true)} />
       <HeroSection onOpenContact={() => setContactOpen(true)} />
       <TechStackMarquee />
       <MarqueeSection />
       <AboutSection onOpenContact={() => setContactOpen(true)} />
       <ServicesSection />
-      <ProjectsSection />
+      <ProjectsSection onOpenContact={() => setContactOpen(true)} />
       <ExperienceSection />
       <EducationSection />
       <ExperienceFooter onOpenContact={() => setContactOpen(true)} />

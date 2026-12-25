@@ -16,7 +16,7 @@ export default function ExperienceFooter({ onOpenContact }: ExperienceFooterProp
       id="contact"
       className="relative z-20 bg-[#0C0C0C] text-[#D7E2EA] px-5 sm:px-8 md:px-10 pt-16 sm:pt-24 pb-12 border-t border-white/10"
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="w-full px-1 sm:px-4 lg:px-8 xl:px-12">
         {/* Big CTA */}
         <FadeIn y={40} className="flex flex-col items-center text-center gap-8 pb-16 sm:pb-20 border-b border-white/10">
           <h2

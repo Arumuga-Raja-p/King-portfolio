@@ -1,13 +1,13 @@
-"use client"
+"use client";
 
-import React from "react"
-import { Award, FileText, GraduationCap, MapPin, Sparkles } from "lucide-react"
-import FadeIn from "./FadeIn"
-import { CERTIFICATIONS, EDUCATION, USER } from "@/lib/portfolio-data"
-import { GlassCrystalAsset, GlassRingAsset } from "./GlassyAssets"
+import React from "react";
+import { Award, FileText, GraduationCap, MapPin, Sparkles } from "lucide-react";
+import FadeIn from "./FadeIn";
+import { CERTIFICATIONS, EDUCATION, USER } from "@/lib/portfolio-data";
+import { GlassCrystalAsset, GlassRingAsset } from "./GlassyAssets";
 
 export default function EducationSection() {
-  const [primaryEdu, ...schoolEdu] = EDUCATION
+  const [primaryEdu, ...schoolEdu] = EDUCATION;
 
   return (
     <section
@@ -18,12 +18,16 @@ export default function EducationSection() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute top-10 -right-24 w-[420px] h-[420px] rounded-full blur-[130px] opacity-20"
-        style={{ background: "radial-gradient(circle, #E61CC8 0%, transparent 70%)" }}
+        style={{
+          background: "radial-gradient(circle, #E61CC8 0%, transparent 70%)",
+        }}
       />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute bottom-0 -left-24 w-[420px] h-[420px] rounded-full blur-[130px] opacity-15"
-        style={{ background: "radial-gradient(circle, #22F3D1 0%, transparent 70%)" }}
+        style={{
+          background: "radial-gradient(circle, #22F3D1 0%, transparent 70%)",
+        }}
       />
 
       {/* Floating Glassy 3D Corner Assets */}
@@ -36,7 +40,7 @@ export default function EducationSection() {
         floatDelay={0.9}
       />
 
-      <div className="relative z-10 max-w-5xl mx-auto">
+      <div className="relative z-10 w-full px-1 sm:px-4 lg:px-8 xl:px-12">
         <FadeIn
           y={40}
           className="mb-14 sm:mb-20 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6"
@@ -49,12 +53,15 @@ export default function EducationSection() {
               className="leading-[0.95] tracking-tight"
               style={{ fontSize: "clamp(2.8rem, 8.5vw, 106px)" }}
             >
-              <span className="font-stylish hero-heading mr-3 sm:mr-4">Learning</span>
+              <span className="font-stylish hero-heading mr-3 sm:mr-4">
+                Learning
+              </span>
               <span className="font-semibold text-[#D7E2EA]">&amp; Roots</span>
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-light text-[#BBCCD7]/65 max-w-xs md:order-1 leading-relaxed">
-            Foundations in computer science, engineering discipline, and continuous certification.
+            Foundations in computer science, engineering discipline, and
+            continuous certification.
           </p>
         </FadeIn>
 
@@ -110,7 +117,12 @@ export default function EducationSection() {
           {/* Stacked School Milestones */}
           <div className="lg:col-span-5 flex flex-col gap-5 sm:gap-6">
             {schoolEdu.map((edu, i) => (
-              <FadeIn key={edu.degree} delay={0.12 + i * 0.08} y={30} className="flex-1">
+              <FadeIn
+                key={edu.degree}
+                delay={0.12 + i * 0.08}
+                y={30}
+                className="flex-1"
+              >
                 <div className="relative h-full overflow-hidden rounded-[28px] border border-white/12 bg-white/[0.025] backdrop-blur-xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 hover:border-[#BBCCD7]/40">
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-3">
@@ -139,13 +151,19 @@ export default function EducationSection() {
 
           {/* Full-width Certification Banner */}
           {CERTIFICATIONS.map((cert) => (
-            <FadeIn key={cert.name} delay={0.25} y={24} className="lg:col-span-12">
+            <FadeIn
+              key={cert.name}
+              delay={0.25}
+              y={24}
+              className="lg:col-span-12"
+            >
               <div className="relative overflow-hidden rounded-[28px] border border-white/15 bg-white/[0.03] backdrop-blur-xl px-6 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-y-0 left-0 w-1"
                   style={{
-                    background: "linear-gradient(180deg, #22F3D1, #7C5CFF, #E61CC8)",
+                    background:
+                      "linear-gradient(180deg, #22F3D1, #7C5CFF, #E61CC8)",
                   }}
                 />
                 <div className="flex items-center gap-4">
@@ -179,5 +197,5 @@ export default function EducationSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

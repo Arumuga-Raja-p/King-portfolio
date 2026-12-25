@@ -9,14 +9,6 @@ type HeroSectionProps = {
   onOpenContact: () => void;
 };
 
-const NAV_LINKS = [
-  { label: "Home", href: "#top" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
-];
-
 export default function HeroSection({ onOpenContact }: HeroSectionProps) {
   return (
     <section
@@ -33,12 +25,12 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
         }}
       />
 
-      {/* Sleek Floating Pill Navbar */}
+      {/* Clean Minimal Top Bar (navigation lives on creative left SideNavbar) */}
       <FadeIn
-        as="nav"
+        as="header"
         delay={0}
         y={-20}
-        className="relative z-30 flex items-center justify-between px-5 sm:px-8 md:px-12 pt-5 md:pt-7"
+        className="relative z-30 flex items-center justify-between px-5 sm:px-8 md:px-20 pt-5 md:pt-7"
       >
         {/* Brand mark */}
         <a
@@ -57,20 +49,6 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
           </span>
         </a>
 
-        {/* Centered Glass Pill Links */}
-        <ul className="hidden md:flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-xl px-2 py-1.5 list-none shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
-          {NAV_LINKS.map((item) => (
-            <li key={item.label}>
-              <a
-                href={item.href}
-                className="block rounded-full px-4 py-1.5 text-[13px] font-normal tracking-wide text-[#D7E2EA]/75 transition-all duration-200 hover:bg-white/10 hover:text-white"
-              >
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-
         {/* Right Action */}
         <button
           type="button"
@@ -81,45 +59,25 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
         </button>
       </FadeIn>
 
-      {/* Mobile compact nav pill */}
-      <FadeIn
-        delay={0.05}
-        y={-10}
-        className="relative z-30 flex md:hidden justify-center px-4 mt-2"
-      >
-        <ul className="flex items-center gap-0.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-xl px-1.5 py-1 list-none">
-          {NAV_LINKS.slice(1).map((item) => (
-            <li key={item.label}>
-              <a
-                href={item.href}
-                className="block rounded-full px-3 py-1 text-[11px] font-normal tracking-wide text-[#D7E2EA]/80 hover:bg-white/10 hover:text-white transition-colors"
-              >
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </FadeIn>
-
       {/* Editorial Hero Heading: Normal first text + Stylish italic serif second word */}
-      <div className="relative z-20 overflow-hidden px-4 mt-2 sm:mt-4 md:mt-2 text-center">
+      <div className="relative z-20 px-4 mt-0 sm:-mt-4 md:-mt-6 lg:-mt-8 text-center">
         <FadeIn delay={0.15} y={40}>
-          <h1 className="select-none leading-[0.95] tracking-tight">
-            <span className="inline-block font-light text-[#D7E2EA] text-[10vw] sm:text-[9vw] md:text-[8vw] lg:text-[7.2vw] mr-3 sm:mr-5 md:mr-6 align-baseline">
+          <h1 className="select-none leading-[1.12] tracking-tight">
+            <span className="inline-block font-light text-[#D7E2EA] text-[10vw] sm:text-[9vw] md:text-[8vw] lg:text-[7vw] mr-3 sm:mr-5 md:mr-6 align-baseline">
               Hi, I&apos;m
             </span>
-            <span className="inline-block font-stylish hero-heading text-[16vw] sm:text-[14.5vw] md:text-[13vw] lg:text-[12vw] pr-2 sm:pr-3 align-baseline">
+            <span className="inline-block font-stylish hero-heading text-[16vw] sm:text-[14.5vw] md:text-[13vw] lg:text-[11.2vw] pr-2 sm:pr-3 pb-2 align-baseline">
               Raja
             </span>
           </h1>
-          <p className="mt-2 text-[11px] sm:text-xs md:text-sm uppercase tracking-[0.35em] text-[#BBCCD7]/65 font-light">
+          <p className="mt-1 text-[11px] sm:text-xs md:text-sm uppercase tracking-[0.35em] text-[#BBCCD7]/65 font-light">
             Arumuga Raja P · Full-Stack Developer
           </p>
         </FadeIn>
       </div>
 
       {/* Centered Magnetic Real Portrait — Pure cutout, no frame */}
-      <div className="relative mx-auto mt-6 w-[300px] sm:mt-0 sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:bottom-0 z-10 sm:w-[390px] md:w-[460px] lg:w-[520px] pointer-events-auto">
+      <div className="relative mx-auto mt-6 w-[300px] sm:mt-0 sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:bottom-0 z-10 sm:w-[clamp(400px,54vh,560px)] md:w-[clamp(440px,58vh,600px)] lg:w-[clamp(460px,64vh,600px)] xl:w-[clamp(500px,66vh,660px)] 2xl:w-[clamp(540px,68vh,740px)] pointer-events-auto">
         <FadeIn delay={0.45} y={36}>
           <Magnet
             padding={150}

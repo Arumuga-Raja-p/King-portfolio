@@ -168,3 +168,97 @@ export function GlassRingAsset({ className = "", floatDelay = 1.1 }: AssetProps)
     </FloatWrap>
   )
 }
+
+/** Brand-new Services asset: iridescent 3D gears mechanism render */
+export function GlassMechanismAsset({ className = "", floatDelay = 0.2 }: AssetProps) {
+  return (
+    <FloatWrap className={className} floatDelay={floatDelay}>
+      <img
+        src="/glass-mechanism.jpg"
+        alt=""
+        aria-hidden="true"
+        className="w-full h-auto object-contain select-none"
+        style={{
+          mixBlendMode: "screen",
+          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+        }}
+      />
+    </FloatWrap>
+  )
+}
+
+/** Brand-new Services asset: iridescent 3D lightning prism render */
+export function GlassBoltAsset({ className = "", floatDelay = 0.9 }: AssetProps) {
+  return (
+    <FloatWrap className={className} floatDelay={floatDelay}>
+      <img
+        src="/glass-bolt.jpg"
+        alt=""
+        aria-hidden="true"
+        className="w-full h-auto object-contain select-none"
+        style={{
+          mixBlendMode: "screen",
+          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+        }}
+      />
+    </FloatWrap>
+  )
+}
+
+/** Brand-new Projects asset: iridescent 3D origami rocket render */
+export function GlassRocketAsset({ className = "", floatDelay = 0.3 }: AssetProps) {
+  return (
+    <FloatWrap className={className} floatDelay={floatDelay}>
+      <img
+        src="/glass-rocket.jpg"
+        alt=""
+        aria-hidden="true"
+        className="w-full h-auto object-contain select-none"
+        style={{
+          mixBlendMode: "screen",
+          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
+        }}
+      />
+    </FloatWrap>
+  )
+}
+
+/** Brand-new Projects asset: iridescent 3D stacked glass browser cards */
+export function GlassLayersAsset({ className = "", floatDelay = 1.0 }: AssetProps) {
+  return (
+    <FloatWrap className={className} floatDelay={floatDelay}>
+      <svg
+        viewBox="0 0 180 180"
+        className="w-full h-auto drop-shadow-[0_18px_38px_rgba(34,243,209,0.28)]"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id="lay-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#22F3D1" />
+            <stop offset="35%" stopColor="#FFFFFF" />
+            <stop offset="68%" stopColor="#7C5CFF" />
+            <stop offset="100%" stopColor="#E61CC8" />
+          </linearGradient>
+          <linearGradient id="lay-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#22253A" stopOpacity="0.88" />
+            <stop offset="55%" stopColor="#0E1018" stopOpacity="0.92" />
+            <stop offset="100%" stopColor="#351E4A" stopOpacity="0.88" />
+          </linearGradient>
+        </defs>
+        <g transform="rotate(-12 90 90)">
+          <rect x="26" y="64" width="112" height="72" rx="16" fill="url(#lay-fill)" stroke="url(#lay-rim)" strokeWidth="3.5" opacity="0.58" />
+          <rect x="36" y="50" width="112" height="72" rx="16" fill="url(#lay-fill)" stroke="url(#lay-rim)" strokeWidth="4" opacity="0.8" />
+          <rect x="46" y="36" width="112" height="72" rx="16" fill="url(#lay-fill)" stroke="url(#lay-rim)" strokeWidth="5" />
+          <circle cx="62" cy="52" r="3" fill="#22F3D1" />
+          <circle cx="72" cy="52" r="3" fill="#FFFFFF" opacity="0.85" />
+          <circle cx="82" cy="52" r="3" fill="#E61CC8" />
+          <rect x="60" y="68" width="58" height="7" rx="3.5" fill="url(#lay-rim)" opacity="0.7" />
+          <rect x="60" y="83" width="84" height="6" rx="3" fill="#BBCCD7" opacity="0.28" />
+        </g>
+      </svg>
+    </FloatWrap>
+  )
+}

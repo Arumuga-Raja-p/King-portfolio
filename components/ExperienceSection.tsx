@@ -34,7 +34,7 @@ export default function ExperienceSection() {
         floatDelay={0.7}
       />
 
-      <div className="relative z-10 max-w-5xl mx-auto">
+      <div className="relative z-10 w-full px-1 sm:px-4 lg:px-8 xl:px-12">
         <FadeIn y={40} className="mb-14 sm:mb-20 text-left">
           <p className="text-[11px] uppercase tracking-[0.4em] text-[#BBCCD7]/60 mb-3 font-light">
             04 &nbsp;/&nbsp; Career Journey

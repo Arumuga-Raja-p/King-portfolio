@@ -8,8 +8,17 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-kanit)", "'Kanit'", "sans-serif"],
-        kanit: ["var(--font-kanit)", "'Kanit'", "sans-serif"],
+        sans: [
+          "-apple-system",
+          "BlinkMacSystemFont",
+          '"SF Pro Display"',
+          '"SF Pro Text"',
+          "var(--font-dm-sans)",
+          '"Helvetica Neue"',
+          "system-ui",
+          "sans-serif",
+        ],
+        kanit: ["var(--font-dm-sans)", "system-ui", "sans-serif"],
       },
       colors: {
         dark: "#0C0C0C",

@@ -77,7 +77,7 @@ export default function AboutSection({ onOpenContact }: AboutSectionProps) {
       </FadeIn>
 
       {/* Centered Content */}
-      <div className="relative z-10 flex flex-col items-center gap-16 sm:gap-20 md:gap-24 max-w-4xl mx-auto">
+      <div className="relative z-10 flex flex-col items-center gap-16 sm:gap-20 md:gap-24 w-full px-4 sm:px-8 lg:px-16">
         <div className="flex flex-col items-center gap-10 sm:gap-14 md:gap-16">
           <FadeIn delay={0} y={40} className="text-center">
             <p className="text-[11px] uppercase tracking-[0.4em] text-[#BBCCD7]/60 mb-3 font-light">
@@ -87,14 +87,16 @@ export default function AboutSection({ onOpenContact }: AboutSectionProps) {
               className="leading-[0.95] tracking-tight"
               style={{ fontSize: "clamp(3rem, 11vw, 130px)" }}
             >
-              <span className="font-light text-[#D7E2EA] mr-3 sm:mr-5">About</span>
+              <span className="font-light text-[#D7E2EA] mr-3 sm:mr-5">
+                About
+              </span>
               <span className="font-stylish hero-heading pr-2">me.</span>
             </h2>
           </FadeIn>
 
           <AnimatedText
             text="I'm Arumuga Raja P, a Computer Science graduate and Full-Stack Developer at StejasSYS building Mahasya — a production wellness and e-commerce platform. I craft fast, scalable experiences with Next.js, TypeScript, PostgreSQL, Prisma, Supabase, and Razorpay. Let's build something incredible together!"
-            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[560px]"
+            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[780px]"
             style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
           />
         </div>
