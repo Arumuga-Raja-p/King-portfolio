@@ -377,6 +377,18 @@ export default function ProjectsSection({
     };
   }, [selectedProject]);
 
+  useEffect(() => {
+    const clearHover = () => setHoveredProject(null);
+    window.addEventListener("scroll", clearHover, { passive: true });
+    window.addEventListener("wheel", clearHover, { passive: true });
+    window.addEventListener("blur", clearHover);
+    return () => {
+      window.removeEventListener("scroll", clearHover);
+      window.removeEventListener("wheel", clearHover);
+      window.removeEventListener("blur", clearHover);
+    };
+  }, []);
+
   const openProject = (proj: CaseStudyProject) => {
     setSelectedProject(proj);
     setDrawerTab("client");
@@ -394,6 +406,7 @@ export default function ProjectsSection({
       id="projects"
       className="relative z-10 bg-transparent text-[#D7E2EA] px-5 sm:px-8 md:px-12 py-24 sm:py-28 md:py-32 overflow-hidden"
       onMouseMove={handleMouseMove}
+      onMouseLeave={() => setHoveredProject(null)}
     >
       {/* Floating Glassy 3D Assets (unique to Projects) */}
       <GlassRocketAsset

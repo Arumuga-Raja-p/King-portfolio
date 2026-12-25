@@ -5,7 +5,6 @@ import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import Lenis from "lenis"
 import HeroSection from "./HeroSection"
-import TechStackMarquee from "./TechStackMarquee"
 import MarqueeSection from "./MarqueeSection"
 import AboutSection from "./AboutSection"
 import ServicesSection from "./ServicesSection"
@@ -83,7 +82,6 @@ export default function ClientApp() {
       </div>
       <SideNavbar onOpenContact={() => setContactOpen(true)} />
       <HeroSection onOpenContact={() => setContactOpen(true)} />
-      <TechStackMarquee />
       <MarqueeSection />
       <AboutSection onOpenContact={() => setContactOpen(true)} />
       <ServicesSection />

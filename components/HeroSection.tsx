@@ -6,6 +6,7 @@ import { Sparkles } from "lucide-react";
 import FadeIn from "./FadeIn";
 import Magnet from "./Magnet";
 import ContactButton from "./ContactButton";
+import TechStackMarquee from "./TechStackMarquee";
 
 type HeroSectionProps = {
   onOpenContact: () => void;
@@ -344,7 +345,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
       </FadeIn>
 
       {/* Editorial Hero Heading: Normal first text + Stylish italic serif second word */}
-      <div className="relative z-20 px-4 mt-0 sm:-mt-4 md:-mt-6 lg:-mt-8 text-center">
+      <div className="relative z-20 px-4 mt-0 sm:-mt-8 md:-mt-10 lg:-mt-12 text-center">
         <FadeIn delay={0.15} y={40}>
           <h1 className="select-none leading-[1.12] tracking-tight">
             <span className="inline-block font-light text-[#D7E2EA] text-[10vw] sm:text-[9vw] md:text-[8vw] lg:text-[7vw] mr-3 sm:mr-5 md:mr-6 align-baseline">
@@ -361,7 +362,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
       </div>
 
       {/* Centered Magnetic Real Portrait — Pure cutout, no frame */}
-      <div className="relative mx-auto mt-4 w-[340px] sm:mt-0 sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:bottom-0 z-10 sm:w-[clamp(440px,62vh,620px)] md:w-[clamp(500px,66vh,680px)] lg:w-[clamp(460px,64vh,600px)] xl:w-[clamp(500px,66vh,660px)] 2xl:w-[clamp(540px,68vh,740px)] pointer-events-auto">
+      <div className="relative mx-auto mt-4 w-[340px] sm:mt-0 sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:bottom-0 z-10 sm:w-[clamp(440px,62vh,620px)] md:w-[clamp(500px,66vh,680px)] lg:w-[clamp(480px,64vh,620px)] xl:w-[clamp(520px,66vh,680px)] 2xl:w-[clamp(560px,68vh,740px)] pointer-events-auto">
         <FadeIn delay={0.45} y={36}>
           <Magnet
             padding={150}
@@ -386,24 +387,28 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
         </FadeIn>
       </div>
 
-      {/* Bottom Bar */}
-      <div className="relative z-20 flex items-end justify-between px-5 sm:px-6 md:px-12 pb-6 pt-2 sm:pt-0 sm:pb-8 md:pb-10 sm:mt-auto">
-        <FadeIn delay={0.35} y={20}>
-          <p
-            className="text-[#D7E2EA]/85 font-light uppercase tracking-wide leading-snug max-w-[180px] sm:max-w-[220px] md:max-w-[260px]"
-            style={{ fontSize: "clamp(0.7rem, 1.1vw, 1.05rem)" }}
-          >
-            crafting striking &amp; scalable web products with modern design
-          </p>
-        </FadeIn>
+      {/* Bottom Bar + Embedded Hero Tech Stack Marquee */}
+      <div className="relative z-20 flex flex-col sm:mt-auto">
+        <div className="flex items-end justify-between px-5 sm:px-6 md:px-12 pb-4 pt-2 sm:pt-0 sm:pb-5">
+          <FadeIn delay={0.35} y={20}>
+            <p
+              className="text-[#D7E2EA]/85 font-light uppercase tracking-wide leading-snug max-w-[180px] sm:max-w-[220px] md:max-w-[260px]"
+              style={{ fontSize: "clamp(0.7rem, 1.1vw, 1.05rem)" }}
+            >
+              crafting striking &amp; scalable web products with modern design
+            </p>
+          </FadeIn>
 
-        <FadeIn delay={0.5} y={20} className="lg:hidden">
-          <ContactButton
-            onClick={onOpenContact}
-            label="Contact Me"
-            className="!px-5 !py-2.5 sm:!px-6 sm:!py-3 !text-[10px] sm:!text-xs"
-          />
-        </FadeIn>
+          <FadeIn delay={0.5} y={20} className="lg:hidden">
+            <ContactButton
+              onClick={onOpenContact}
+              label="Contact Me"
+              className="!px-5 !py-2.5 sm:!px-6 sm:!py-3 !text-[10px] sm:!text-xs"
+            />
+          </FadeIn>
+        </div>
+
+        <TechStackMarquee />
       </div>
     </section>
   );

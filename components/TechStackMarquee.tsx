@@ -89,9 +89,9 @@ export default function TechStackMarquee() {
   const track = [...STACK, ...STACK]
 
   return (
-    <section
+    <div
       aria-label="Tech stack"
-      className="relative z-10 w-full overflow-hidden pt-7 pb-11 sm:pt-8 sm:pb-12 bg-transparent"
+      className="relative z-30 w-full overflow-hidden py-3 sm:py-4 bg-transparent"
     >
       {/* Edge fade mask on track wrapper */}
       <div
@@ -104,17 +104,17 @@ export default function TechStackMarquee() {
         }}
       >
         <div
-          className="flex w-max items-center animate-[tech-scroll_75s_linear_infinite] group-hover:[animation-play-state:paused]"
-          style={{ gap: "clamp(40px, 5vw, 84px)" }}
+          className="flex w-max items-center animate-[tech-scroll_55s_linear_infinite] group-hover:[animation-play-state:paused]"
+          style={{ gap: "clamp(28px, 3.6vw, 56px)" }}
         >
           {track.map((item, idx) => (
             <React.Fragment key={`${item.name}-${idx}`}>
               <div
-                className="inline-flex shrink-0 items-center whitespace-nowrap font-extrabold tracking-[-0.04em] leading-[1.1] text-[#D7E2EA]"
+                className="inline-flex shrink-0 items-center whitespace-nowrap font-bold tracking-[-0.03em] leading-[1.1] text-[#D7E2EA]"
                 style={{
                   fontFamily: "var(--font-archivo), 'Archivo', sans-serif",
-                  fontSize: "clamp(30px, 3.6vw, 52px)",
-                  gap: "0.36em",
+                  fontSize: "clamp(19px, 2.2vw, 30px)",
+                  gap: "0.38em",
                 }}
               >
                 <img
@@ -122,7 +122,7 @@ export default function TechStackMarquee() {
                   alt=""
                   aria-hidden="true"
                   loading="lazy"
-                  className={`h-[1.04em] w-[1.04em] shrink-0 object-contain ${
+                  className={`h-[1.08em] w-[1.08em] shrink-0 object-contain ${
                     item.invertOnDark ? "invert brightness-110" : ""
                   }`}
                 />
@@ -131,12 +131,12 @@ export default function TechStackMarquee() {
               <span
                 aria-hidden="true"
                 className="shrink-0 w-[1px] bg-white/[0.16]"
-                style={{ height: "clamp(22px, 2.4vw, 34px)" }}
+                style={{ height: "clamp(14px, 1.6vw, 22px)" }}
               />
             </React.Fragment>
           ))}
         </div>
       </div>
-    </section>
+    </div>
   )
 }
