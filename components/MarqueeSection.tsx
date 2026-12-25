@@ -52,7 +52,7 @@ export default function MarqueeSection() {
   return (
     <section
       ref={sectionRef}
-      className="bg-[#0C0C0C] pt-10 sm:pt-12 md:pt-14 pb-10 overflow-hidden"
+      className="relative z-10 bg-transparent pt-10 sm:pt-12 md:pt-14 pb-10 overflow-hidden"
     >
       <div className="flex flex-col gap-3">
         {/* Row 1 — moves RIGHT on scroll */}

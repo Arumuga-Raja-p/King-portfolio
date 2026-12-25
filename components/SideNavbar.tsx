@@ -86,8 +86,8 @@ export default function SideNavbar({ onOpenContact }: SideNavbarProps) {
 
   return (
     <>
-      {/* DESKTOP / TABLET — Creative Floating Left-Side Rail (perfectly centered top-to-bottom) */}
-      <div className="pointer-events-none fixed left-3 lg:left-5 inset-y-0 z-[70] hidden md:flex items-center">
+      {/* DESKTOP / LAPTOP — Creative Floating Left-Side Rail (perfectly centered top-to-bottom) */}
+      <div className="pointer-events-none fixed left-3 lg:left-5 inset-y-0 z-[70] hidden lg:flex items-center">
       <motion.nav
         aria-label="Primary side navigation"
         initial={{ opacity: 0, x: -24 }}
@@ -213,10 +213,10 @@ export default function SideNavbar({ onOpenContact }: SideNavbarProps) {
       </motion.nav>
       </div>
 
-      {/* MOBILE — Compact Bottom Floating Glass Dock */}
+      {/* MOBILE / TABLET — Compact Bottom Floating Glass Dock */}
       <nav
         aria-label="Mobile navigation"
-        className="fixed bottom-4 left-1/2 -translate-x-1/2 z-[70] flex md:hidden items-center gap-1 rounded-full border border-white/15 bg-[#0C0C0C]/88 backdrop-blur-2xl px-2 py-1.5 shadow-[0_14px_40px_rgba(0,0,0,0.85)] max-w-[94vw]"
+        className="fixed bottom-4 left-1/2 -translate-x-1/2 z-[70] flex lg:hidden items-center gap-1 rounded-full border border-white/15 bg-[#0C0C0C]/88 backdrop-blur-2xl px-2 py-1.5 shadow-[0_14px_40px_rgba(0,0,0,0.85)] max-w-[94vw]"
       >
         {NAV_ITEMS.filter((i) => i.id !== "experience" && i.id !== "education").map((item) => {
           const Icon = item.icon

@@ -14,7 +14,7 @@ export default function ExperienceFooter({ onOpenContact }: ExperienceFooterProp
   return (
     <footer
       id="contact"
-      className="relative z-20 bg-[#0C0C0C] text-[#D7E2EA] px-5 sm:px-8 md:px-10 pt-16 sm:pt-24 pb-12 border-t border-white/10"
+      className="relative z-20 bg-transparent text-[#D7E2EA] px-5 sm:px-8 md:px-10 pt-16 sm:pt-24 pb-12 border-t border-white/10"
     >
       <div className="w-full px-1 sm:px-4 lg:px-8 xl:px-12">
         {/* Big CTA */}

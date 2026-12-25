@@ -31,10 +31,15 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
-.font-stylish {
+.font-stylish,
+.font-stylish.hero-heading {
   font-family: var(--font-instrument), 'Instrument Serif', Georgia, serif;
   font-style: italic;
   font-weight: 400;
+  background: linear-gradient(123deg, #B600A8 10%, #7621B0 52%, #BE4C00 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 @keyframes tech-scroll {

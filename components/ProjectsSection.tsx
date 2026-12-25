@@ -279,13 +279,13 @@ COMMIT;`,
     period: "2024",
     impact: "RESTful CRUD API + PostgreSQL integration",
     tagline:
-      "Full-stack web app for managing student records and marks through clean REST APIs and responsive CRUD interfaces.",
+      "Full-stack Student Management System built with HTML5, CSS3, JavaScript, Node.js (Express), and PostgreSQL for structured student records and marks.",
     problem:
-      "Manual record-keeping for student profiles and academic marks was slow and error-prone.",
+      "Managing student profiles and academic marks manually was slow, unstructured, and prone to human error across devices.",
     solution:
-      "Built a full-stack application with Express.js REST endpoints, PostgreSQL relational tables, and a clean responsive frontend for instant CRUD operations.",
+      "Used semantic HTML and responsive CSS for a mobile-friendly UI, JavaScript DOM methods and fetch() for live API calls, and Node.js/Express REST APIs backed by PostgreSQL SQL queries.",
     outcome:
-      "Streamlined academic record management with validated inputs and structured SQL persistence.",
+      "Delivered complete frontend-backend integration with real-database CRUD operations for student data and marks.",
     tech: [
       "HTML5",
       "CSS3",
@@ -296,17 +296,17 @@ COMMIT;`,
     ],
     architecture: {
       summary:
-        "Classic clean 3-tier architecture separating responsive UI, Express REST controllers, and PostgreSQL storage.",
+        "Clean 3-tier full-stack architecture connecting semantic responsive UI via fetch() to Node.js/Express REST APIs and PostgreSQL.",
       flow: [
-        "Frontend Client",
-        "Express REST API",
-        "Input Validation",
-        "PostgreSQL DB",
+        "Semantic HTML5 / CSS3 UI",
+        "JS DOM + fetch()",
+        "Node.js / Express REST API",
+        "PostgreSQL SQL Queries",
       ],
       highlights: [
-        "Structured RESTful endpoints for create, read, update, and delete workflows",
-        "Parameterized SQL queries preventing SQL injection",
-        "Responsive table and form UX working smoothly across screens",
+        "Semantic HTML5 and responsive CSS3 layout for structured, mobile-friendly usability",
+        "Dynamic frontend interactivity powered by DOM methods and fetch() API calls",
+        "Node.js & Express REST APIs handling student records and marks CRUD with PostgreSQL",
       ],
       snippetTitle: "students.route.js",
       snippet: `router.post("/students", async (req, res) => {
@@ -392,7 +392,7 @@ export default function ProjectsSection({
   return (
     <section
       id="projects"
-      className="relative z-10 bg-[#0C0C0C] text-[#D7E2EA] px-5 sm:px-8 md:px-12 py-24 sm:py-28 md:py-32 overflow-hidden"
+      className="relative z-10 bg-transparent text-[#D7E2EA] px-5 sm:px-8 md:px-12 py-24 sm:py-28 md:py-32 overflow-hidden"
       onMouseMove={handleMouseMove}
     >
       {/* Floating Glassy 3D Assets (unique to Projects) */}

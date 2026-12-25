@@ -15,6 +15,7 @@ import EducationSection from "./EducationSection"
 import ExperienceFooter from "./ExperienceFooter"
 import ContactModal from "./ContactModal"
 import GyroscopeCursor from "./GyroscopeCursor"
+import GlowCursor from "./GlowCursor"
 import SideNavbar from "./SideNavbar"
 import { notifyLenisChange } from "@/lib/use-lenis"
 
@@ -68,6 +69,18 @@ export default function ClientApp() {
   return (
     <main className="bg-[#0C0C0C] min-h-screen w-full" style={{ overflowX: "clip" }}>
       <GyroscopeCursor />
+      <div className="pointer-events-none fixed inset-0 z-0">
+        <GlowCursor
+          color="#B600A8"
+          secondaryColor="#BE4C00"
+          intensity={1.3}
+          trailWidth={3}
+          linger={1.4}
+          glow={1.2}
+          clickBurst
+          theme="dark"
+        />
+      </div>
       <SideNavbar onOpenContact={() => setContactOpen(true)} />
       <HeroSection onOpenContact={() => setContactOpen(true)} />
       <TechStackMarquee />

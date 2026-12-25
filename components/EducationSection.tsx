@@ -12,7 +12,7 @@ export default function EducationSection() {
   return (
     <section
       id="education"
-      className="relative z-10 bg-[#0C0C0C] text-[#D7E2EA] px-5 sm:px-8 md:px-10 py-24 sm:py-32 overflow-hidden border-t border-white/10"
+      className="relative z-10 bg-transparent text-[#D7E2EA] px-5 sm:px-8 md:px-10 py-24 sm:py-32 overflow-hidden border-t border-white/10"
     >
       {/* Subtle holographic background glows */}
       <div

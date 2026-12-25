@@ -13,7 +13,7 @@ export default function AboutSection({ onOpenContact }: AboutSectionProps) {
   return (
     <section
       id="about"
-      className="relative min-h-screen flex items-center justify-center bg-[#0C0C0C] px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
+      className="relative z-10 min-h-screen flex items-center justify-center bg-transparent px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
     >
       {/* 4 Decorative 3D Corner Images */}
       <FadeIn
@@ -95,9 +95,9 @@ export default function AboutSection({ onOpenContact }: AboutSectionProps) {
           </FadeIn>
 
           <AnimatedText
-            text="I'm Arumuga Raja P, a Computer Science graduate and Full-Stack Developer at StejasSYS building Mahasya — a production wellness and e-commerce platform. I craft fast, scalable experiences with Next.js, TypeScript, PostgreSQL, Prisma, Supabase, and Razorpay. Let's build something incredible together!"
-            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[780px]"
-            style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
+            text="I'm Arumuga Raja P, a Computer Science graduate from SCAD College of Engineering and Technology, Tirunelveli, currently working as a Full-Stack Developer at StejasSYS on Mahasya — a production wellness and e-commerce platform. Previously a Front-End Intern at ICANIO Technologies, I specialize in building fast, scalable web applications with Next.js, React, TypeScript, Node.js, Tailwind CSS, PostgreSQL, Prisma, Supabase, Razorpay, and headless CMS tools like Sanity and Directus. Driven by clean architecture, sharp problem-solving, and seamless user experiences — let's build something incredible together!"
+            className="text-[#D7E2EA] font-medium text-center leading-relaxed max-w-[820px]"
+            style={{ fontSize: "clamp(1rem, 1.8vw, 1.3rem)" }}
           />
         </div>
 

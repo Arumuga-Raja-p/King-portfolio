@@ -38,11 +38,6 @@ export function GlassCursorAsset({ className = "", floatDelay = 0 }: AssetProps)
         alt=""
         aria-hidden="true"
         className="w-full h-auto object-contain select-none"
-        style={{
-          mixBlendMode: "screen",
-          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 56%, transparent 94%)",
-          maskImage: "radial-gradient(circle at 50% 50%, #000 56%, transparent 94%)",
-        }}
       />
     </FloatWrap>
   )
@@ -53,15 +48,10 @@ export function GlassCodeAsset({ className = "", floatDelay = 0.8 }: AssetProps)
   return (
     <FloatWrap className={className} floatDelay={floatDelay}>
       <img
-        src="/glass-code.jpg"
+        src="/glass-code.png"
         alt=""
         aria-hidden="true"
         className="w-full h-auto object-contain select-none"
-        style={{
-          mixBlendMode: "screen",
-          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-        }}
       />
     </FloatWrap>
   )
@@ -174,15 +164,10 @@ export function GlassMechanismAsset({ className = "", floatDelay = 0.2 }: AssetP
   return (
     <FloatWrap className={className} floatDelay={floatDelay}>
       <img
-        src="/glass-mechanism.jpg"
+        src="/glass-mechanism.png"
         alt=""
         aria-hidden="true"
         className="w-full h-auto object-contain select-none"
-        style={{
-          mixBlendMode: "screen",
-          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-        }}
       />
     </FloatWrap>
   )
@@ -193,15 +178,10 @@ export function GlassBoltAsset({ className = "", floatDelay = 0.9 }: AssetProps)
   return (
     <FloatWrap className={className} floatDelay={floatDelay}>
       <img
-        src="/glass-bolt.jpg"
+        src="/glass-bolt.png"
         alt=""
         aria-hidden="true"
         className="w-full h-auto object-contain select-none"
-        style={{
-          mixBlendMode: "screen",
-          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-        }}
       />
     </FloatWrap>
   )
@@ -212,15 +192,10 @@ export function GlassRocketAsset({ className = "", floatDelay = 0.3 }: AssetProp
   return (
     <FloatWrap className={className} floatDelay={floatDelay}>
       <img
-        src="/glass-rocket.jpg"
+        src="/glass-rocket.png"
         alt=""
         aria-hidden="true"
         className="w-full h-auto object-contain select-none"
-        style={{
-          mixBlendMode: "screen",
-          WebkitMaskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-          maskImage: "radial-gradient(circle at 50% 50%, #000 58%, transparent 95%)",
-        }}
       />
     </FloatWrap>
   )

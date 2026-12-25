@@ -647,7 +647,7 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative z-10 bg-[#0C0C0C] text-[#D7E2EA] py-20 sm:py-24 md:py-28 overflow-hidden"
+      className="relative z-10 bg-transparent text-[#D7E2EA] py-20 sm:py-24 md:py-28 overflow-hidden"
     >
       {/* Subtle silver ambient glow behind center card */}
       <div

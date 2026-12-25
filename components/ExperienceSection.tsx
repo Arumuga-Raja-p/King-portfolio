@@ -10,7 +10,7 @@ export default function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="relative z-10 bg-[#0C0C0C] text-[#D7E2EA] px-5 sm:px-8 md:px-10 py-24 sm:py-32 overflow-hidden"
+      className="relative z-10 bg-transparent text-[#D7E2EA] px-5 sm:px-8 md:px-10 pt-24 sm:pt-32 pb-32 sm:pb-40 overflow-hidden"
     >
       {/* Subtle iridescent ambient glows */}
       <div
@@ -24,13 +24,13 @@ export default function ExperienceSection() {
         style={{ background: "radial-gradient(circle, #22F3D1 0%, transparent 70%)" }}
       />
 
-      {/* Floating Glassy 3D Corner Assets */}
+      {/* Floating Glassy 3D Corner Assets — kept cleanly in foreground corners */}
       <GlassCursorAsset
-        className="hidden md:block absolute top-14 right-[4%] lg:right-[7%] w-[120px] lg:w-[155px] z-0"
+        className="hidden md:block absolute top-12 right-[4%] lg:right-[6%] w-[115px] lg:w-[145px] z-20"
         floatDelay={0}
       />
       <GlassCodeAsset
-        className="hidden md:block absolute bottom-14 left-[3%] lg:left-[6%] w-[115px] lg:w-[150px] z-0"
+        className="hidden md:block absolute bottom-6 left-[3%] lg:left-[5%] w-[125px] lg:w-[155px] z-20"
         floatDelay={0.7}
       />
 
@@ -52,15 +52,14 @@ export default function ExperienceSection() {
         </FadeIn>
 
         {/* Creative Glowing Vertical Timeline */}
-        <div className="relative pl-7 sm:pl-12">
-          {/* Vertical iridescent rail */}
+        <div className="relative pl-9 sm:pl-14">
+          {/* Vertical iridescent rail — centered mathematically with orbs */}
           <div
             aria-hidden="true"
-            className="absolute left-[11px] sm:left-[19px] top-3 bottom-3 w-[2px] rounded-full"
+            className="absolute left-[9px] sm:left-[17px] top-8 bottom-6 w-[2px] rounded-full"
             style={{
               background:
-                "linear-gradient(180deg, #22F3D1 0%, #7C5CFF 52%, #E61CC8 100%)",
-              opacity: 0.55,
+                "linear-gradient(180deg, #22F3D1 0%, #7C5CFF 58%, rgba(230,28,200,0.45) 85%, transparent 100%)",
             }}
           />
 
@@ -69,9 +68,9 @@ export default function ExperienceSection() {
               const isCurrent = exp.period.toLowerCase().includes("present")
               return (
                 <FadeIn key={exp.company} delay={idx * 0.12} y={32} className="relative">
-                  {/* Timeline glowing node */}
+                  {/* Timeline glowing node — dead center on vertical rail */}
                   <div
-                    className="absolute -left-[25px] sm:-left-[37px] top-7 h-5 w-5 rounded-full flex items-center justify-center bg-[#0C0C0C] border-2"
+                    className="absolute -left-[36px] sm:-left-[48px] top-8 h-5 w-5 rounded-full flex items-center justify-center bg-[#0C0C0C] border-2 z-10"
                     style={{
                       borderColor: idx === 0 ? "#22F3D1" : "#7C5CFF",
                       boxShadow:
@@ -139,7 +138,7 @@ export default function ExperienceSection() {
                         </div>
                       </div>
 
-                      <p className="mt-4 text-sm sm:text-base font-light text-[#D7E2EA]/75 leading-relaxed max-w-3xl">
+                      <p className="mt-4 text-sm sm:text-base font-light text-[#D7E2EA]/75 leading-relaxed max-w-5xl">
                         {exp.description}
                       </p>
 
